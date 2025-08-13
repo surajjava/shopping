@@ -1,0 +1,9 @@
+<app-header></app-header>
+<main class="container">
+  <router-outlet></router-outlet>
+</main>
+
+<!-- simple toast outlet -->
+<div class="toast-container">
+  <div *ngFor="let t of toasts$ | async" class="toast">{{ t }}</div>
+</div>

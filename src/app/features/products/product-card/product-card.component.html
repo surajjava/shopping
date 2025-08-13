@@ -1,0 +1,11 @@
+<article class="card">
+  <img [src]="product.imageUrl" [alt]="product.name" />
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    <h3 style="margin:6px 0;">{{ product.name }}</h3>
+    <div class="price">\${{ product.price }}</div>
+  </div>
+  <small>{{ product.brand }}</small>
+  <button (click)="add()" style="margin-top:auto; padding:8px 10px; border:none; border-radius:8px; background:#111; color:#fff;">
+    Add to cart
+  </button>
+</article>

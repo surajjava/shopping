@@ -1,0 +1,13 @@
+<header class="header">
+  <nav class="nav container">
+    <a routerLink="/" class="brand">NG14 Shop</a>
+
+    <div style="display:flex; align-items:center; gap:12px;">
+      <a routerLink="/products">Products</a>
+      <a routerLink="/cart" style="display:flex; align-items:center; gap:6px;">
+        <span>Cart</span>
+        <span class="badge">{{ count$ | async }}</span>
+      </a>
+    </div>
+  </nav>
+</header>
